@@ -30,6 +30,7 @@
 3. **内置 Agent Skill 与制造行业预设**：
    - 通用闭环 Skill：[`skills/drawio-audit/SKILL.md`](./skills/drawio-audit/SKILL.md)
    - 制造 / MES 业务预设（`--preset manufacturing`）：[`skills/manufacturing-preset/SKILL.md`](./skills/manufacturing-preset/SKILL.md)
+   - **完整制造业务绘图套件（V1.9）**：如需完整的制造/MES 业务流程图方法论、专属工业图库与 5 套端到端 `.drawio` 教学案例，请访问配套仓库 [manufacturing-flowchart-skill](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill)。
 
 ---
 

@@ -106,6 +106,7 @@ Drop the bundled agent skills into your coding agent to create a self-healing di
 
 - **Generic Agent Skill**: [`skills/drawio-audit/SKILL.md`](./skills/drawio-audit/SKILL.md) — teaches any AI agent to run `layout` + `diff`, interpret JSON failure coordinates, and fix diagrams until exit `0`.
 - **Manufacturing / MES Business Preset**: [`skills/manufacturing-preset/SKILL.md`](./skills/manufacturing-preset/SKILL.md) — use with `--preset manufacturing` for industrial SOP / MES / ERP process maps (electronic info-flow source checks, system-window endpoint gaps, unbridged info-flow crossings).
+- **Full Manufacturing Flowchart Kit (V1.9)**: Looking for the complete bilingual manufacturing & business flowchart methodology, custom industrial icon library, and 5 end-to-end `.drawio` examples? Check out our companion repo [manufacturing-flowchart-skill](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill).
 
 ---
 
