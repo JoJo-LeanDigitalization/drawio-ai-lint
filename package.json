@@ -1,0 +1,39 @@
+{
+  "name": "drawio-ai-lint",
+  "version": "1.0.0",
+  "description": "Rendered-state geometric layout auditor and topology diff linter for AI-generated draw.io (.drawio) diagrams.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "drawio",
+    "diagrams-net",
+    "mxgraph",
+    "ai-agent",
+    "mcp",
+    "flowchart",
+    "linter",
+    "layout-audit",
+    "playwright",
+    "skill"
+  ],
+  "bin": {
+    "drawio-ai-lint": "./bin/drawio-ai-lint.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "lint:broken": "node bin/drawio-ai-lint.mjs layout examples/broken-ai-output.drawio",
+    "lint:fixed": "node bin/drawio-ai-lint.mjs layout examples/fixed-output.drawio",
+    "diff:examples": "node bin/drawio-ai-lint.mjs diff examples/broken-ai-output.drawio examples/fixed-output.drawio"
+  },
+  "peerDependencies": {
+    "playwright": ">=1.40.0"
+  },
+  "peerDependenciesMeta": {
+    "playwright": {
+      "optional": true
+    }
+  }
+}
